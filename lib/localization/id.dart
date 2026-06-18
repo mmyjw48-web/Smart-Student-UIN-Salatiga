@@ -1,0 +1,23 @@
+// lib/localization/id.dart
+const Map<String, String> idStrings = {
+  'app_name': 'Smart Student',
+  'home': 'Home',
+  'berita': 'Berita',
+  'notifikasi': 'Notifikasi',
+  'akun': 'Akun',
+  'menu': 'Menu',
+  'pengumuman': 'Pengumuman',
+  'jadwal': 'Jadwal',
+  'presensi': 'Presensi',
+  'kehadiran': 'Kehadiran',
+  'penawaran_mk': 'Penawaran MK',
+  'krs': 'KRS',
+  'khs': 'KHS',
+  'biaya_kuliah': 'Biaya Kuliah',
+  'edom': 'EDOM',
+  'riwayat_ip': 'Riwayat IP',
+  'reminder': 'Reminder',
+  'create_reminder': 'Create New Reminder',
+  'bahasa': 'Bahasa',
+  'profil': 'Profil Saya',
+};

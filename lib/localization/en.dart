@@ -1,0 +1,23 @@
+// lib/localization/en.dart
+const Map<String, String> enStrings = {
+  'app_name': 'Smart Student',
+  'home': 'Home',
+  'berita': 'News',
+  'notifikasi': 'Notifications',
+  'akun': 'Account',
+  'menu': 'Menu',
+  'pengumuman': 'Announcement',
+  'jadwal': 'Schedule',
+  'presensi': 'Attendance',
+  'kehadiran': 'Presence',
+  'penawaran_mk': 'Course Offering',
+  'krs': 'Study Plan Card',
+  'khs': 'Grade Card',
+  'biaya_kuliah': 'Tuition Fee',
+  'edom': 'EDOM',
+  'riwayat_ip': 'GPA History',
+  'reminder': 'Reminder',
+  'create_reminder': 'Create New Reminder',
+  'bahasa': 'Language',
+  'profil': 'My Profile',
+};

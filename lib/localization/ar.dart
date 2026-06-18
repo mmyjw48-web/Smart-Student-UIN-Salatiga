@@ -1,0 +1,23 @@
+// lib/localization/ar.dart
+const Map<String, String> arStrings = {
+  'app_name': 'الطالب الذكي',
+  'home': 'الرئيسية',
+  'berita': 'الأخبار',
+  'notifikasi': 'الإشعارات',
+  'akun': 'الحساب',
+  'menu': 'القائمة',
+  'pengumuman': 'الإعلانات',
+  'jadwal': 'الجدول',
+  'presensi': 'الحضور',
+  'kehadiran': 'سجل الحضور',
+  'penawaran_mk': 'عروض المقررات',
+  'krs': 'بطاقة خطة الدراسة',
+  'khs': 'بطاقة الدرجات',
+  'biaya_kuliah': 'رسوم الدراسة',
+  'edom': 'تقييم المحاضر',
+  'riwayat_ip': 'سجل المعدل',
+  'reminder': 'التذكير',
+  'create_reminder': 'إنشاء تذكير جديد',
+  'bahasa': 'اللغة',
+  'profil': 'ملفي الشخصي',
+};
